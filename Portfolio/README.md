@@ -1,6 +1,6 @@
 # Unidade 7 — Portfólio de TI (duas implementações)
 
-Portfólio pessoal de Alexandre Pivetta Xavier, feito de duas formas, com o mesmo perfil e os mesmos seis projetos:
+Portfólio pessoal de Alexandre Pivetta Xavier, feito de duas formas, com o mesmo perfil e os seis projetos do meu GitHub (github.com/Alexandre-devel):
 
 - `Portfolio_TI_Bootstrap_Vue.html`: Bootstrap + Vue (precisa de internet para carregar as bibliotecas).
 - `Portfolio_TI_HTML_CSS_JS.html`: HTML5 + CSS + JavaScript nativos (funciona também offline).
@@ -18,8 +18,10 @@ Executados no Google Chrome, nas duas versões, com o mesmo resultado.
 | Ação | Resultado esperado | Resultado observado |
 |---|---|---|
 | Abrir a página | 6 projetos. | 6 projetos. |
-| Buscar Python | 4 projetos. | 4 projetos (Painel de evasão, Organizador de acervo, Análise de atendimentos e Relatório semanal). |
-| Buscar evasao e selecionar Dados | 1 projeto, Painel de evasão. | 1 projeto, Painel de evasão. |
+| Buscar Python | 1 projeto. | 1 projeto (Sistema de Gestão de Acervo Bibliotecário). |
+| Selecionar JavaScript | 3 projetos. | 3 projetos (Desafio Felipão, Segundo Desafio Felipão e Desafio de Lógica Inicial). |
+| Buscar logica e selecionar JavaScript | 2 projetos. | 2 projetos (Desafio Felipão e Desafio de Lógica Inicial). |
+| Selecionar Web | 2 projetos. | 2 projetos (Projeto-Bootcamp e github-page). |
 | Buscar Python e selecionar Web | Nenhum projeto. | Nenhum projeto encontrado. |
 | Clicar em Limpar filtros | Busca vazia, categoria Todas e 6 projetos. | Busca vazia, categoria Todas e 6 projetos. |
 
