@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfólio de TI · Alexandre Pivetta Xavier</title>
+  <title>Portfólio de TI · Alex Martins</title>
   
   <style>
     /* Identidade visual compartilhada para facilitar a comparação. */
@@ -50,9 +50,9 @@
   <!-- HTML semântico identifica a apresentação, o conteúdo principal e o rodapé. -->
   <header class="hero">
     <div class="shell">
-      <p class="role">Portfólio de TI · Desenvolvimento</p>
-      <h1>Alexandre Pivetta Xavier</h1>
-      <p class="intro">Estudante de ADS. Desenvolvo em Python e JavaScript e organizo meus projetos no GitHub.</p>
+      <p class="role">Portfólio de TI · Desenvolvimento e dados</p>
+      <h1>Alex Martins</h1>
+      <p class="intro">Estudante de ADS. Desenvolvo interfaces, analiso dados e automatizo tarefas.</p>
       <a href="#projetos">Ver projetos</a>
     </div>
   </header>
@@ -64,51 +64,51 @@
         <div class=""><label for="busca">Buscar projeto</label>
 <input id="busca" type="search" placeholder="Ex.: Python" ></div>
         <div class=""><label for="categoria">Categoria</label>
-<select id="categoria" ><option value="">Todas</option><option>Web</option><option>Python</option><option>JavaScript</option></select></div>
+<select id="categoria" ><option value="">Todas</option><option>Web</option><option>Dados</option><option>Automação</option></select></div>
         <div class=""><button id="limpar" type="button" >Limpar filtros</button></div>
       </div>
       <p id="status" class="status" role="status">6 projetos encontrados</p>
       <div id="lista" class="grid">
-        <article class="project" data-categoria="Python">
-          <p class="category">Python</p>
-          <h3>Sistema de Gestão de Acervo Bibliotecário</h3>
-          <p>Sistema em programação orientada a objetos: cadastro de livros, empréstimos com limite de 3 por leitor e prazo de 14 dias para devolução.</p>
-          <p class="stack">Python · POO</p>
+        <article class="project" data-categoria="Web">
+          <p class="category">Web</p>
+          <h3>Calculadora de Média</h3>
+          <p>Validação de notas e cálculo de aprovação em um formulário responsivo.</p>
+          <p class="stack">HTML · Bootstrap · Vue</p>
+        </article>
+        <article class="project" data-categoria="Dados">
+          <p class="category">Dados</p>
+          <h3>Painel de evasão</h3>
+          <p>Visualização de indicadores acadêmicos por semestre e por curso.</p>
+          <p class="stack">Python · Pandas · Plotly</p>
+        </article>
+        <article class="project" data-categoria="Automação">
+          <p class="category">Automação</p>
+          <h3>Organizador de acervo</h3>
+          <p>Classificação de arquivos e geração de um inventário em CSV.</p>
+          <p class="stack">Python · CSV</p>
         </article>
         <article class="project" data-categoria="Web">
           <p class="category">Web</p>
-          <h3>Projeto-Bootcamp</h3>
-          <p>Portfólio acadêmico e profissional do Bootcamp I, reunindo currículo, slides de apresentação e site pessoal.</p>
-          <p class="stack">HTML · Git · GitHub</p>
+          <h3>Vitrine de projetos</h3>
+          <p>Catálogo responsivo com busca e seleção por categoria.</p>
+          <p class="stack">HTML · CSS · JavaScript</p>
         </article>
-        <article class="project" data-categoria="Web">
-          <p class="category">Web</p>
-          <h3>github-page</h3>
-          <p>Site de portfólio pessoal criado no Google Sites para praticar a organização e o versionamento de repositórios.</p>
-          <p class="stack">Google Sites · HTML · GitHub</p>
+        <article class="project" data-categoria="Dados">
+          <p class="category">Dados</p>
+          <h3>Análise de atendimentos</h3>
+          <p>Tratamento de registros para identificar horários de maior demanda.</p>
+          <p class="stack">Python · Pandas</p>
         </article>
-        <article class="project" data-categoria="JavaScript">
-          <p class="category">JavaScript</p>
-          <h3>Desafio Felipão</h3>
-          <p>Desafio de lógica que define o rank de um jogador, de Ferro a Radiante, a partir da sua experiência.</p>
-          <p class="stack">JavaScript</p>
-        </article>
-        <article class="project" data-categoria="JavaScript">
-          <p class="category">JavaScript</p>
-          <h3>Segundo Desafio Felipão</h3>
-          <p>Função que calcula o saldo de vitórias de um herói e informa o seu nível, de Ferro a Imortal.</p>
-          <p class="stack">JavaScript</p>
-        </article>
-        <article class="project" data-categoria="JavaScript">
-          <p class="category">JavaScript</p>
-          <h3>Desafio de Lógica Inicial</h3>
-          <p>Primeiro programa em JavaScript: um Olá mundo exibido no console.</p>
-          <p class="stack">JavaScript</p>
+        <article class="project" data-categoria="Automação">
+          <p class="category">Automação</p>
+          <h3>Relatório semanal</h3>
+          <p>Consolidação de dados de planilhas em um resumo de acompanhamento.</p>
+          <p class="stack">Python · OpenPyXL</p>
         </article>
       </div>
     </section>
   </main>
-  <footer><div class="shell">Alexandre Pivetta Xavier · Portfólio de TI</div></footer>
+  <footer><div class="shell">Alex Martins · Portfólio demonstrativo</div></footer>
   <script>
     // Ignora diferenças de acentuação e de maiúsculas na busca.
     function normalizar(texto) {
